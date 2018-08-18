@@ -6,7 +6,7 @@ The day changes the bin size when showing histograms of volume, active days, and
 
 The months input for the power chart changes the amount of data that is viewed and curve fitted.
 
-![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/activeDays.PNG?raw=true)
-![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/sessions.PNG?raw=true)
-![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/volume.PNG?raw=true)
-![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/power.PNG?raw=true)
+![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/activeDays.png?raw=true)
+![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/sessions.png?raw=true)
+![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/volume.png?raw=true)
+![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/power.png?raw=true)
