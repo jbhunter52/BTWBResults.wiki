@@ -5,3 +5,8 @@ I created an application to pull my Beyond the Whiteboard workout data and let m
 The day changes the bin size when showing histograms of volume, active days, and total sessions data.
 
 The months input for the power chart changes the amount of data that is viewed and curve fitted.
+
+![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/activeDays.PNG?raw=true)
+![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/sessions.PNG?raw=true)
+![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/volume.PNG?raw=true)
+![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/power.PNG?raw=true)
