@@ -1,4 +1,3 @@
-Welcome to the BTBWResults wiki!
 
 I created an application to pull my Beyond the Whiteboard workout data and let me view my volume and days worked out over the years.  I decided to put it on github to see if anyone else found it useful.  Let me know how it works.
 
