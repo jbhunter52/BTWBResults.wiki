@@ -15,6 +15,6 @@ The months input for the power chart changes the amount of data that is viewed a
 New Changes:
 Addition of parsing of erg data that is monostructural (single movement) for rowing and echo bike.  You can view cals/min vs workout duration.  Also there is a 3d fitting and prediction from a fitted function for cals/min or cals/hr for a certain work:rest ratio and total work time.
 
-![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/rowErg.png?raw=true)
-![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/bikeErg.png?raw=true)
-![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/row3d.png?raw=true)
+![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/rowErg.PNG?raw=true)
+![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/bikeErg.PNG?raw=true)
+![](https://github.com/jbhunter52/BTBWResults/blob/master/wiki/row3d.PNG?raw=true)
